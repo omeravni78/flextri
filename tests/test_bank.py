@@ -103,8 +103,9 @@ def test_bank_fields_and_search():
     swims = bank.search(workouts, plan_code="O_8_TRI", week=2, discipline="swim")
     assert [w.code for w in swims] == ["O_8_TRI_W2_S1", "O_8_TRI_W2_S2", "O_8_TRI_W2_S3"]
     assert {(w.plan_weeks, w.weeks_to_race, w.race, w.phase) for w in swims} == {(8, 6, "olympic", "base")}
-    race = bank.search(workouts, slot="race")
-    assert len(race) == 1 and race[0].weeks_to_race == 0 and race[0].key
+    races = bank.search(workouts, slot="race")
+    assert sorted(r.plan_code for r in races) == sorted({w.plan_code for w in workouts})  # one race per plan
+    assert all(r.weeks_to_race == 0 and r.key for r in races)
 
 
 def test_scheduled_workouts_keep_their_bank_code():
