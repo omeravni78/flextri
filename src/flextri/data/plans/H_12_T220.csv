@@ -1,0 +1,76 @@
+code,week,phase,day,slot,discipline,duration_min,intensity,key,description
+H_12_T220_W1_S1,1,base,,swim,swim,45,4,,"Interval: 6x50m + polo sighting; 4x200m steady, 20s RI; 4x150m hard, 15s RI; 4x100m very hard, 10s RI (2100 m)"
+H_12_T220_W1_B1,1,base,,bike,bike,70,3,,Pace: 2x[25 min @RP; 5 min recovery]
+H_12_T220_W1_R1,1,base,,run,run,55,4,yes,"Interval: 5x2 km @10s/km faster than target 70.3 RP, 60s RI"
+H_12_T220_W1_B2,1,base,,bike,bike,60,2,,"Recovery: 1 hr easy, keep heart rate and rpm comfortable"
+H_12_T220_W1_B3,1,base,,long_ride,bike,180,3,yes,Endurance 80-90 km: include 2x15 km hard with 10 km moderate between; ride a route like your 70.3 course
+H_12_T220_W1_R2,1,base,,long_run,run,70,4,yes,"Tempo: 2x6 km @20s/km faster than target 70.3 RP, 3 min recovery between"
+H_12_T220_W2_S1,2,base,,swim,swim,40,4,,Interval: 2x[2x100m easy + pull buoy; 4x200m hard; 20s RI] (2000 m)
+H_12_T220_W2_X1,2,base,,brick,brick,90,3,yes,2x[15 km bike @RP + 3 km run @RP]
+H_12_T220_W2_B1,2,base,,bike,bike,60,5,yes,Interval: 5x[2 min standing climb hard; 2 min recovery; 2 min high rpm hard; 2 min recovery]
+H_12_T220_W2_S2,2,base,,swim,swim,45,3,,"Endurance: 5x400m @RP, 30s RI (2000 m)"
+H_12_T220_W2_R1,2,base,,run,run,25,2,,Recovery: 4 km @15s/km slower than target 70.3 RP
+H_12_T220_W2_B2,2,base,,long_ride,bike,140,3,yes,Endurance 60-70 km: focus on body position and nutrition strategy
+H_12_T220_W2_R2,2,base,,long_run,run,95,3,yes,Endurance 16 km: fine-tune your RP; include a run/walk strategy if necessary
+H_12_T220_W3_S1,3,base,,swim,swim,40,3,,"Interval: 20x100m @RP, 10s RI (2000 m)"
+H_12_T220_W3_B1,3,base,,bike,bike,85,3,,Tempo: 5x[12 min @RP; 3 min recovery]
+H_12_T220_W3_R1,3,base,,run,run,70,4,yes,Tempo 12 km: 6x[1 km @RP; 500 m hard; 500 m recovery pace]
+H_12_T220_W3_B2,3,base,,bike,bike,75,5,yes,"Interval: 5x[4 min hard; 2 min recovery], 5 min moderate, 10x[2 min very hard; 1 min recovery]"
+H_12_T220_W3_S2,3,base,,swim,swim,45,3,,Endurance 2 km: hold target 70.3 RP and stay in control
+H_12_T220_W3_X1,3,base,,brick,brick,175,3,yes,"Endurance: 60 km bike + 10 km run, both @target 70.3 RP"
+H_12_T220_W4_S1,4,base,,swim,swim,40,4,,Time trial 1.9 km: treat like a time trial and swim sustainably hard
+H_12_T220_W4_B1,4,base,,bike,bike,70,3,,Pace: 2x[25 min @RP; 5 min recovery]
+H_12_T220_W4_R1,4,base,,run,run,55,4,yes,"Interval: 5x2 km @10s/km faster than RP, 50s RI"
+H_12_T220_W4_B2,4,base,,bike,bike,60,2,,"Recovery: 1 hr easy, keep heart rate and rpm comfortable"
+H_12_T220_W4_B3,4,base,,long_ride,bike,210,3,yes,Endurance 100 km: include 2x20 km hard with 10 km moderate between; ride a route like your 70.3 course
+H_12_T220_W4_R2,4,base,,long_run,run,75,4,yes,"Tempo: 2x7 km @20s/km faster than target 70.3 RP, 3 min recovery between"
+H_12_T220_W5_S1,5,build,,swim,swim,45,4,,"Interval: 6x50m + polo sighting; 4x200m steady, 20s RI; 4x150m hard, 15s RI; 4x100m very hard, 10s RI (2100 m)"
+H_12_T220_W5_X1,5,build,,brick,brick,105,3,yes,Pace: 2x[18 km bike @RP + 3 km run @RP]
+H_12_T220_W5_B1,5,build,,bike,bike,60,5,yes,Interval: 5x[2 min standing climb hard; 2 min recovery; 2 min high rpm hard; 2 min recovery]
+H_12_T220_W5_S2,5,build,,swim,swim,45,3,,"Endurance: 5x400m @RP, 30s RI (2000 m)"
+H_12_T220_W5_R1,5,build,,run,run,25,2,,Recovery: 4 km @15s/km slower than target 70.3 RP
+H_12_T220_W5_B2,5,build,,long_ride,bike,140,3,yes,Endurance 60-70 km: focus on body position and nutrition strategy
+H_12_T220_W5_R2,5,build,,long_run,run,105,3,yes,Endurance 18 km: fine-tune your RP; include a run/walk strategy if necessary
+H_12_T220_W6_S1,6,build,,swim,swim,40,4,,Interval: 2x[2x100m easy + pull buoy; 4x200m hard; 20s RI] (2000 m)
+H_12_T220_W6_R1,6,build,,run,run,70,4,yes,Tempo 12 km: 6x[1 km @RP; 500 m hard; 500 m recovery pace]
+H_12_T220_W6_B1,6,build,,bike,bike,75,5,yes,"Interval: 5x[4 min hard; 2 min recovery], 5 min moderate, 10x[2 min very hard; 1 min recovery]"
+H_12_T220_W6_S2,6,build,,swim,swim,50,3,,Endurance 2.4 km: hold target 70.3 RP and stay in control
+H_12_T220_W6_X1,6,build,,brick,brick,185,3,yes,"60 km bike + 12 km run, both @target 70.3 RP"
+H_12_T220_W7_S1,7,build,,swim,swim,40,3,,"Interval: 20x100m @RP, 10s RI (2000 m)"
+H_12_T220_W7_B1,7,build,,bike,bike,75,3,,Pace: 2x[30 min @RP; 5 min recovery]
+H_12_T220_W7_R1,7,build,,run,run,75,4,yes,"Interval: 6x2 km @10s/km faster than RP, 50s RI"
+H_12_T220_W7_B2,7,build,,bike,bike,60,2,,"Recovery: 1 hr easy, keep heart rate and rpm comfortable"
+H_12_T220_W7_B3,7,build,,long_ride,bike,230,3,yes,Endurance 110 km: include 3x20 km hard with 10 km moderate between; ride a route like your 70.3 course
+H_12_T220_W7_R2,7,build,,long_run,run,75,4,yes,"Tempo: 2x7 km @20s/km faster than RP, 3 min recovery between"
+H_12_T220_W8_S1,8,build,,swim,swim,40,4,,Time trial 1.9 km: treat like a time trial and swim sustainably hard
+H_12_T220_W8_X1,8,build,,brick,brick,120,3,yes,2x[20 km bike @RP + 4 km run @RP]
+H_12_T220_W8_B1,8,build,,bike,bike,70,5,yes,Interval: 10x[2 min building pace; 2 min high rpm hard; 2 min recovery]
+H_12_T220_W8_S2,8,build,,swim,swim,40,3,,"Endurance: 3x600m @RP, 45s RI (1800 m)"
+H_12_T220_W8_R1,8,build,,run,run,25,2,,Recovery: 4 km @15s/km slower than RP
+H_12_T220_W8_B2,8,build,,long_ride,bike,150,3,yes,Endurance 70 km: focus on body position and nutrition strategy
+H_12_T220_W8_R2,8,build,,long_run,run,115,3,yes,Endurance 18-20 km: fine-tune your RP; include a run/walk strategy if necessary (e.g. 3 km run / 30s walk)
+H_12_T220_W9_S1,9,peak,,swim,swim,45,4,,"Interval: 6x50m + polo sighting; 4x200m steady, 20s RI; 4x150m hard, 15s RI; 4x100m very hard, 10s RI (2100 m)"
+H_12_T220_W9_B1,9,peak,,bike,bike,85,3,,Tempo: 5x[12 min @RP; 3 min recovery]
+H_12_T220_W9_R1,9,peak,,run,run,70,4,yes,Tempo 12 km: 4x[1.5 km @RP; 1 km hard; 500 m recovery pace]
+H_12_T220_W9_B2,9,peak,,bike,bike,80,5,yes,"Interval: 8x[3 min hard; 1 min recovery], 5 min moderate, 8x[3 min hard; 1 min recovery]"
+H_12_T220_W9_S2,9,peak,,swim,swim,55,3,,Endurance 2.4 km open water: include contact with other swimmers if possible
+H_12_T220_W9_X1,9,peak,,brick,brick,85,3,yes,"5 km bike + 14 km run, both @target 70.3 RP; wear race kit"
+H_12_T220_W10_S1,10,peak,,swim,swim,40,4,,Interval: 2x[2x100m easy + pull buoy; 4x200m hard; 20s RI] (2000 m)
+H_12_T220_W10_B1,10,peak,,bike,bike,75,3,,Pace: 2x[30 min @RP; 5 min recovery]
+H_12_T220_W10_R1,10,peak,,run,run,75,4,yes,Interval: 6x[2 km @10s/km faster than RP; 50s RI]
+H_12_T220_W10_B2,10,peak,,bike,bike,60,2,,"Recovery: 1 hr easy, keep heart rate and rpm comfortable"
+H_12_T220_W10_B3,10,peak,,long_ride,bike,190,3,yes,Endurance 90 km: include 2x20 km hard with 10 km moderate between; ride a route like your 70.3 course
+H_12_T220_W10_R2,10,peak,,long_run,run,85,4,yes,"Tempo: 2x8 km @20s/km faster than target 70.3 RP, 4 min recovery between"
+H_12_T220_W11_S1,11,peak,,swim,swim,40,3,,"Interval: 20x100m @RP, 10s RI (2000 m)"
+H_12_T220_W11_X1,11,peak,,brick,brick,80,3,yes,2x[15 km bike @RP + 2 km run @RP]
+H_12_T220_W11_R1,11,peak,,run,run,50,4,yes,Tempo 8 km: 4x[500 m @RP; 1 km hard; 500 m recovery pace]
+H_12_T220_W11_B1,11,peak,,bike,bike,70,3,,Tempo: 4x[12 min @RP; 3 min recovery]
+H_12_T220_W11_S2,11,peak,,swim,swim,55,3,,Endurance 2.4 km open water: practise target 70.3 RP and sighting
+H_12_T220_W11_R2,11,peak,,run,run,20,2,,Recovery: 3 km @15s/km slower than RP
+H_12_T220_W11_X2,11,peak,,brick,brick,155,3,yes,"50 km bike + 10 km run, both @target 70.3 RP; wear race kit"
+H_12_T220_W12_S1,12,taper,,swim,swim,30,3,,"Interval: 12x100m @RP, 15s RI (1200 m)"
+H_12_T220_W12_R1,12,taper,,run,run,40,4,,"Interval: 6x1 km @10s/km faster than target 70.3 RP, 60s RI"
+H_12_T220_W12_B1,12,taper,,bike,bike,50,3,,Pace: 2x[15 min @RP; 5 min recovery]
+H_12_T220_W12_S2,12,taper,,pre_race,swim,20,2,,pre-race: 1 km easy swim on the race course
+H_12_T220_W12_R2,12,taper,,pre_race,run,12,2,,"pre-race: 2 km easy run, just stretching the legs"
+H_12_T220_W12_R3,12,taper,,race,run,0,5,yes,"RACE DAY: half-distance triathlon (1.9 km swim, 90 km bike, 21.1 km run)"
